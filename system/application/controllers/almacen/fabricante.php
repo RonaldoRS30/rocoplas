@@ -29,8 +29,8 @@ class Fabricante extends controller{
 
         public function listar(){
             $data['base_url'] = $this->url;
-            $data['titulo_busqueda'] = "BUSCAR FABRICANTES";
-            $data['titulo'] = "RELACIÓN DE FABRICANTES";
+            $data['titulo_busqueda'] = "BUSCAR SUBFAMILIAS";
+            $data['titulo'] = "RELACIÓN DE SUBFAMILIAS";
             $this->layout->view('almacen/fabricante_index', $data);
         }
 

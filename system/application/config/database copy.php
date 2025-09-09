@@ -30,7 +30,7 @@ $db['default']['hostname'] = "localhost";
 //house
 $db['default']['username'] = "root";
 $db['default']['password'] = "";
-$db['default']['database'] = "sistemadefactura_distribuidoratriplea";
+$db['default']['database'] = "amcsolution2_rocoplas";
 
 
 #$db['default']['username'] = "osafactc2_demoAct";

@@ -251,7 +251,7 @@
                             </select>
                         </div>
                         <div class="col-sm-2 col-md-2 col-lg-2">
-                            <label for="nvo_fabricante">FABRICANTE:</label>
+                            <label for="nvo_fabricante">SUBFAMILIA:</label>
                             <select id="nvo_fabricante" name="nvo_fabricante" class="form-control h-3">
                                 <option value=""> :: SELECCIONE :: </option> <?php
                                 foreach ($fabricantes as $i => $val) { ?>

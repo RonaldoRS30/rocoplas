@@ -22,7 +22,7 @@
                     <div class="acciones">
                         <div id="botonBusqueda">
                             <ul class="lista_botones">
-                                <li id="nuevo" data-toggle='modal' data-target='#add_fabricante'>Fabricante</li>
+                                <li id="nuevo" data-toggle='modal' data-target='#add_fabricante'>Subfamilia</li>
                             </ul>
                             <ul id="limpiarC" class="lista_botones">
                                 <li id="limpiar">Limpiar</li>
